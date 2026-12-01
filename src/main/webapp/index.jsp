@@ -13,11 +13,16 @@
     <p>Aplicação didática para a disciplina Programação para Web I.</p>
     <nav>
         <a class="btn" href="${pageContext.request.contextPath}/alunos">Gerenciar alunos</a>
-        if (request.getSession().getAttribute("usuarioLogado") != null) {
+        <%
+            String user = (String) session.getAttribute("usuarioLogado");
+            if (user != null) {
+        %>
             <a class="btn" href="${pageContext.request.contextPath}/logout">Logout</a>
-        } else {
+        <%
+            } else {
+        %>
             <a class="btn" href="${pageContext.request.contextPath}/login">Login</a>
-        }
+        <%
     </nav>
 </main>
 <footer>Programação para Web I</footer>
