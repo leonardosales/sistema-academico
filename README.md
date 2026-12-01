@@ -1,7 +1,7 @@
-# Etapa 6 — CRUD completo
+# Etapa 7 — Login, sessão e filtro
 
     ## Objetivo da etapa
-    Implementar cadastro, listagem, edição, exclusão e pesquisa de alunos com Servlets, JSP, JDBC e DAO.
+    Proteger as telas do CRUD com login, sessão HTTP e filtro de autenticação.
 
     ## Conceitos trabalhados
     - PostgreSQL com Docker
@@ -10,6 +10,10 @@
 - DAO
 - CRUD
 - Servlet + JSP + banco
+- sessão
+- login
+- logout
+- filtro de autenticação
 
     ## Como executar
 
