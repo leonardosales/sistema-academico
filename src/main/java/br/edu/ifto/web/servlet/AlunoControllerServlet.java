@@ -24,12 +24,6 @@ public class AlunoControllerServlet extends HttpServlet {
     protected void doGet(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
 
-        HttpSession sessao = request.getSession(false);
-        if (sessao == null || sessao.getAttribute("usuarioLogado") == null) {
-            response.sendRedirect(request.getContextPath() + "/login");
-            return;
-        }
-
         String acao = valorOuPadrao(request.getParameter("acao"), "listar");
 
         try {
